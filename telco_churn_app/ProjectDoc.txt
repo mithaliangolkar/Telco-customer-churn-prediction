@@ -1,0 +1,179 @@
+				Telco Customer Churn Prediction System
+
+
+1. Project Overview
+
+Customer churn is a major challenge for telecom companies, as acquiring new customers is significantly more expensive than retaining existing ones. This project aims to analyze customer behavior and build a machine learning model to predict whether a customer is likely to churn.
+
+The project covers the entire data science lifecycle, including data cleaning, exploratory data analysis (EDA), model training, evaluation, and deployment using a Streamlit web application.
+
+
+2. Objective
+
+The main objectives of this project are:
+
+To understand customer churn patterns using exploratory data analysis
+
+To identify key factors influencing churn
+
+To build a machine learning model to predict churn
+
+To deploy the trained model as an interactive web application
+
+
+3. Dataset Description
+
+Dataset Name: Telco Customer Churn Dataset
+
+Source: Public telecom customer dataset
+
+Number of Records: 7,043
+
+Number of Features: 21 (before preprocessing)
+
+Key Columns:
+
+tenure – Number of months the customer has stayed
+
+MonthlyCharges – Monthly billing amount
+
+TotalCharges – Total amount charged to the customer
+
+Contract – Contract type (Month-to-month, One year, Two year)
+
+InternetService – Type of internet service
+
+PaymentMethod – Billing payment method
+
+Churn – Target variable (Yes / No)
+
+
+4. Data Cleaning & Preprocessing
+
+4.1 Data Quality Issues Identified
+
+The TotalCharges column was stored as an object instead of numeric
+
+Hidden missing values existed as blank strings (" ")
+
+
+4.2 Cleaning Steps Performed
+
+Converted TotalCharges to numeric format
+
+Detected and handled missing values using median imputation
+
+Dropped the customerID column as it is a non-informative identifier
+
+Verified the dataset contained no duplicate records
+
+
+5. Exploratory Data Analysis (EDA)
+
+EDA was performed to understand customer behavior and churn patterns.
+
+Key Insights:
+
+Customers on month-to-month contracts have a much higher churn rate
+
+Customers with shorter tenure are more likely to churn
+
+Higher monthly charges are associated with higher churn
+
+Long-term customers tend to have higher total charges and lower churn
+
+Strong correlation observed between tenure and TotalCharges
+
+These insights help businesses design better retention strategies.
+
+6. Machine Learning Model
+
+6.1 Problem Type
+
+Binary Classification
+
+6.2 Target Variable
+
+Churn (Yes / No)
+
+6.3 Model Used
+
+Logistic Regression
+
+This model was chosen as a baseline due to:
+
+Interpretability
+
+Suitability for binary classification
+
+Industry relevance
+
+7. Model Training & Evaluation
+
+7.1 Data Preparation
+
+Categorical variables encoded using One-Hot Encoding
+
+Dataset split into 80% training and 20% testing
+
+7.2 Evaluation Metrics
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-score
+
+Confusion Matrix
+
+Recall for churned customers was given special importance, as identifying potential churners is critical for business decision-making.
+
+8. Prediction & Inference
+
+The trained model can:
+
+Predict whether a customer will churn (Yes / No)
+
+Provide a churn probability score indicating risk level
+
+This allows businesses to proactively target high-risk customers.
+
+9. Deployment (Streamlit App)
+
+The model was deployed using Streamlit to create an interactive web application.
+
+App Features:
+
+User-friendly sidebar for input
+
+Real-time churn prediction
+
+Probability-based risk categorization:
+
+Low Risk
+
+Medium Risk
+
+High Risk
+
+Visual feedback using color-coded messages
+
+This makes the model accessible to non-technical users.
+
+10. Tools & Technologies Used
+
+Programming Language: Python
+
+Libraries: Pandas, NumPy, Matplotlib, Seaborn
+
+Machine Learning: Scikit-learn
+
+Model Deployment: Streamlit
+
+Model Persistence: Joblib
+
+11. Conclusion
+
+This project demonstrates a complete end-to-end data science workflow, from raw data handling to model deployment. The insights and predictive model can help telecom companies reduce churn by identifying high-risk customers early and taking appropriate retention actions.

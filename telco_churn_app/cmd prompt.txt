@@ -1,0 +1,2 @@
+cd C:\Users\mithali angolkar\telco_churn_app
+python -m streamlit run app.py
